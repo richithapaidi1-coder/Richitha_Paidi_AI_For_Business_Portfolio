@@ -83,8 +83,7 @@ Learned about Natural Language Processing and explored how computers can work wi
 
 I have organized my completed course assignments and project materials in Google Drive. This collection represents the practical work I completed while studying the different machine learning concepts covered in this course.
 
-**[View My AI for Business Portfolio – Google Drive]([https://drive.google.com/drive/folders/1NEPgdICe3z87YiK1-ac55zyFN52EeGNW?usp=sharing](https://drive.google.com/drive/folders/1UWNE8kValeipMT4x0NM4Rfhrl3k9A3sU?usp=sharing))**
-
+**[View My AI for Business Portfolio – Google Drive](https://drive.google.com/drive/folders/1UWNE8kValeipMT4x0NM4Rfhrl3k9A3sU?usp=sharing)**
 ---
 
 ## Conclusion
